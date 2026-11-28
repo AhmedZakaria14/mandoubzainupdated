@@ -3,6 +3,7 @@ import { blogPosts } from '@/data/blogs';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.zain5gsaudi.com';
+  const contactMetadataUpdated = new Date('2026-11-28');
 
   const blogUrls = blogPosts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
@@ -14,13 +15,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: `${baseUrl}/`,
-      lastModified: new Date('2026-09-20'),
+      lastModified: contactMetadataUpdated,
       changeFrequency: 'daily',
       priority: 1.0,
     },
     {
       url: `${baseUrl}/internet-offers`,
-      lastModified: new Date('2026-09-20'),
+      lastModified: contactMetadataUpdated,
       changeFrequency: 'weekly',
       priority: 0.9,
     },

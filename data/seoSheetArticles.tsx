@@ -1,6 +1,7 @@
+import { BRAND_IMAGE_URL } from '@/lib/config';
 import type { BlogPost } from './blogs';
 
-const DefImage = "https://res.cloudinary.com/agxglxfx/image/upload/v1795344315/mandoubzainupdated/zain-banner-0554262261-hq.webp";
+const DefImage = BRAND_IMAGE_URL;
 
 export const seoSheetBlogPosts: BlogPost[] = [
   {

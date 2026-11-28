@@ -9,7 +9,7 @@ $page_title = "عروض ألياف بصرية فى طويق | الدليل ال�
 $page_description = $meta_description;
 $page_keywords = "عروض الياف بصرية طويق, فايبر زين طويق, تركيب الياف طويق, انترنت منزلي طويق, 5G زين طويق, اشتراك الياف بصرية طويق, سعر فايبر زين طويق, موظف 5G طويق, تغطية زين طويق, طريقة الاشتراك في فايبر زين";
 $page_url = $canonical;
-$page_image = "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1777279248/%D9%85%D9%86%D8%AF%D9%88%D8%A8_%D8%B4%D8%B1%D9%83%D8%A9_%D8%B2%D9%8A%D9%86_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6_nppqfj.png";
+$page_image = "https://www.zain5gsaudi.com/images/zain-banner.webp";
 $is_blog_post = true;
 
 // Mock include
@@ -78,7 +78,7 @@ $is_blog_post = true;
   <div class="container">
     <article>
       <div class="hero-img">
-        <img src="https://res.cloudinary.com/dxvjqrb9l/image/upload/v1777279248/%D9%85%D9%86%D8%AF%D9%88%D8%A8_%D8%B4%D8%B1%D9%83%D8%A9_%D8%B2%D9%8A%D9%86_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6_nppqfj.png" alt="مندوب مبيعات زين الرياض لتركيب إنترنت 5G وألياف بصرية - <?php echo $article_title; ?>" loading="lazy" width="800" height="450">
+        <img src="https://www.zain5gsaudi.com/images/zain-banner.webp" alt="مندوب مبيعات زين الرياض لتركيب إنترنت 5G وألياف بصرية - <?php echo $article_title; ?>" loading="lazy" width="800" height="450">
         <div class="number-badge">15</div>
       </div>
       

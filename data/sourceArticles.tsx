@@ -1,7 +1,8 @@
+import { BRAND_IMAGE_URL } from '@/lib/config';
 import type { BlogPost } from './blogs';
 import type { ReactNode } from 'react';
 
-const DefImage = "https://res.cloudinary.com/agxglxfx/image/upload/v1795344315/mandoubzainupdated/zain-banner-0554262261-hq.webp";
+const DefImage = BRAND_IMAGE_URL;
 
 function ArticleContent({ children }: { children: ReactNode }) {
   return <>{children}</>;

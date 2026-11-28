@@ -1,5 +1,6 @@
 import React from 'react';
 import { packages } from '@/data/packages';
+import { BRAND_IMAGE_URL, PHONE_NUMBER, WHATSAPP_NUMBER, SITE_URL } from '@/lib/config';
 import { blogPosts } from '@/data/blogs';
 import { Header, Footer } from '@/components/LayoutComponents';
 import { Slideshow } from '@/components/Slideshow';
@@ -13,18 +14,28 @@ import { Phone, MessageCircle, Zap, ShieldCheck, Sparkles, CheckCircle2 } from '
 import { RiyalIcon } from 'riyal/react';
 import * as motion from 'framer-motion/client';
 
+const homeTitle = `تأسيس وتركيب إنترنت زين | عروض 5G والألياف البصرية | ${PHONE_NUMBER}`;
+const homeDescription = `عروض زين لإنترنت 5G والألياف البصرية مع تأسيس سريع ومودم مجاني في السعودية. للتغطية والاشتراك اتصل على ${PHONE_NUMBER}.`;
+
 export const metadata: Metadata = {
-  title: 'تأسيس وتركيب إنترنت زين | عروض 5G والألياف البصرية',
-  description: 'احصل على أفضل خدمات وعروض زين لإنترنت 5G والألياف البصرية. تأسيس سريع، مودم مجاني، وباقات مميزة لتغطية شاملة في كافة أحياء الرياض والمدينة المنورة والمملكة. اتصل بمندوب زين.',
+  title: { absolute: homeTitle },
+  description: homeDescription,
+  openGraph: {
+    type: 'website',
+    locale: 'ar_SA',
+    siteName: 'انترنت زين 5G وألياف بصرية',
+    url: SITE_URL,
+    title: homeTitle,
+    description: homeDescription,
+    images: [{ url: BRAND_IMAGE_URL, width: 1672, height: 941, alt: homeTitle }],
+  },
+  twitter: { card: 'summary_large_image', title: homeTitle, description: homeDescription, images: [BRAND_IMAGE_URL] },
   alternates: {
-    canonical: 'https://www.zain5gsaudi.com/',
+    canonical: SITE_URL + '/',
   }
 };
 
 export default function Home() {
-  const WHATSAPP_PHONE = "966554262261";
-  const DISPLAY_PHONE = "0554262261";
-
   return (
     <div className="flex flex-col min-h-screen bg-brand-gray font-sans text-brand-secondary">
       <Header />
@@ -41,7 +52,7 @@ export default function Home() {
               "provider": {
                 "@type": "Organization",
                 "name": "مبيعات زين 5G وألياف",
-                "telephone": `+${WHATSAPP_PHONE}`,
+                "telephone": `+${WHATSAPP_NUMBER}`,
                 "image": "https://www.zain5gsaudi.com/images/zain-logo-dark.webp"
               },
               "areaServed": ["الرياض", "المدينة المنورة", "المملكة العربية السعودية"],
@@ -98,7 +109,7 @@ export default function Home() {
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-6">
                 <a 
-                  href={`https://wa.me/${WHATSAPP_PHONE}`} 
+                  href={`https://wa.me/${WHATSAPP_NUMBER}`}
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="group relative inline-flex items-center justify-center gap-3 bg-brand-primary text-brand-secondary px-8 py-4 rounded-full font-bold text-lg overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
@@ -108,11 +119,11 @@ export default function Home() {
                   <span className="relative z-10">تواصل عبر الواتساب</span>
                 </a>
                 <a 
-                  href={`tel:${DISPLAY_PHONE}`} 
+                  href={`tel:${PHONE_NUMBER}`}
                   className="group inline-flex items-center justify-center gap-3 bg-white text-brand-secondary border border-gray-200 px-8 py-4 rounded-full font-bold text-lg shadow-sm hover:border-brand-primary hover:text-brand-primary transition-all duration-300 hover:-translate-y-1"
                 >
                   <Phone className="w-6 h-6 group-hover:scale-110 transition-transform" />
-                  <span dir="ltr" className="tracking-wider">{DISPLAY_PHONE}</span>
+                  <span dir="ltr" className="tracking-wider">{PHONE_NUMBER}</span>
                 </a>
               </div>
 
@@ -269,7 +280,7 @@ export default function Home() {
                     </div>
                   </div>
 
-                  <a href={`https://wa.me/${WHATSAPP_PHONE}`} target="_blank" rel="noopener noreferrer" 
+                  <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer"
                      className={`mt-auto text-center py-4 px-8 rounded-2xl font-bold transition-all duration-300 
                      ${pkg.isPopular ? 'bg-brand-primary text-brand-secondary hover:bg-brand-primary/90 shadow-[0_8px_20px_-6px_rgba(149,193,31,0.5)]' : 'bg-gray-100 text-brand-secondary hover:bg-gray-200'}`}>
                     أطلب وتأسس الآن

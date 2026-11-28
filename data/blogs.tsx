@@ -1,3 +1,4 @@
+import { BRAND_IMAGE_URL } from '@/lib/config';
 import React, { ReactNode } from 'react';
 import Link from 'next/link';
 import { Check, Info } from 'lucide-react';
@@ -18,7 +19,7 @@ export interface BlogPost {
   content?: ReactNode;
 }
 
-const DefImage = 'https://res.cloudinary.com/agxglxfx/image/upload/v1795344315/mandoubzainupdated/zain-banner-0554262261-hq.webp';
+const DefImage = BRAND_IMAGE_URL;
 
 export const blogPosts: BlogPost[] = [
   {

@@ -9,7 +9,7 @@ $page_title = "موظف 5G زين الرياض | الدليل السعودي";
 $page_description = $meta_description;
 $page_keywords = "فايبر انترنت زين, طلب توصيل الياف زين, تقديم طلب 5G زين, طلب تغطية 5G, طريقة طلب فايبر زين, الياف زين تغطية, كيف اطلب الياف, طريقة تركيب 5G زين, موظف ألياف بصرية زين, موظف زين الرياض, 5G زين, الياف زين, تركيب الياف, فايبر زين, طلب تأسيس 5G زين, fiber زين, موظف الياف زين, الموظف ألياف بصرية زين, موظف 5G";
 $page_url = $canonical;
-$page_image = "https://res.cloudinary.com/dxvjqrb9l/image/upload/v1777279248/%D9%85%D9%86%D8%AF%D9%88%D8%A8_%D8%B4%D8%B1%D9%83%D8%A9_%D8%B2%D9%8A%D9%86_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6_nppqfj.png";
+$page_image = "https://www.zain5gsaudi.com/images/zain-banner.webp";
 $is_blog_post = true;
 
 // Mock include
@@ -78,7 +78,7 @@ $is_blog_post = true;
   <div class="container">
     <article>
       <div class="hero-img">
-        <img src="https://res.cloudinary.com/dxvjqrb9l/image/upload/v1777279248/%D9%85%D9%86%D8%AF%D9%88%D8%A8_%D8%B4%D8%B1%D9%83%D8%A9_%D8%B2%D9%8A%D9%86_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6_nppqfj.png" alt="مندوب مبيعات زين الرياض لتركيب إنترنت 5G وألياف بصرية - <?php echo $article_title; ?>" loading="lazy" width="800" height="450">
+        <img src="https://www.zain5gsaudi.com/images/zain-banner.webp" alt="مندوب مبيعات زين الرياض لتركيب إنترنت 5G وألياف بصرية - <?php echo $article_title; ?>" loading="lazy" width="800" height="450">
         <div class="number-badge">1</div>
       </div>
       
